@@ -49,8 +49,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/arcangelo7/astrogods-app.git
-        tag: 5.0.0
-        commit: 3b5724de0a6bc376ec1d5fc0c4ae667da1fec254
+        tag: 6.0.2
+        commit: 18de30b8c3e52de10829aed25cede0b132f0ec64
       - generated/sources/pubspec.json
     modules:
       - generated/modules/flutter-sdk-3.47.7.json
